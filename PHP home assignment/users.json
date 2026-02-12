@@ -1,0 +1,23 @@
+{
+    "676c479f3e324": {
+        "id": "676c479f3e324",
+        "full_name": "Johnny Johnson",
+        "email": "q@q.q",
+        "password": "$2y$10$oQVW9nn1G5F8\/cV94WLpWeOo8n.4.VU1u20HvKJ8NJiHy0\/XblbVG",
+        "admin_status": false
+    },
+    "676c54b08a88c": {
+        "id": "676c54b08a88c",
+        "full_name": "Admin Account",
+        "email": "admin@ikarrental.hu",
+        "password": "$2y$10$TdD8CDxC2qJ8HE7BTONvTuWO9DTHESubxqne\/cND9u.TxdhJK7\/TK",
+        "admin_status": true
+    },
+    "677002e06fe34": {
+        "id": "677002e06fe34",
+        "full_name": "Sreang Vivattanak",
+        "email": "h2g7bj@inf.elte.hu",
+        "password": "$2y$10$IPjv49tIG5hFbdCE5t7bg.IG7QVv..bxCgQav5zhbWNlrhnRkgnxO",
+        "admin_status": false
+    }
+}
